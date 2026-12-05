@@ -12,6 +12,10 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 
 from pathlib import Path
 from environ import Env
+import pymysql
+
+pymysql.install_as_MySQLdb()
+
 
 env = Env()
 Env.read_env()

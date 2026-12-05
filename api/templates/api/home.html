@@ -4,7 +4,7 @@
 {% block content %}
 {% load static %}
 {% load custom_tags %}
-    <link rel="stylesheet" href="{% static 'api/home.css' %}">
+    <link rel="stylesheet" href="{% static 'api/home.css' %}?v=20261115-2">
    <center> <div id="select_equipment_btn" onclick="window.location.href = `{% url 'select_equipment' %}`">{{text}}</div> </center>
    <div id="workouts_count">You can do {{w_count}} workouts</div>
     <div id="container">

@@ -164,6 +164,8 @@ def logout(request):
     request.session["equipment_ids"] = equipment_ids
     return redirect("home")
 
+def keep_alive(request):
+    return HttpResponse("Alive")
 
 class WorkoutCreateAPIView(generics.CreateAPIView):
     serializer_class = WorkoutSerializer

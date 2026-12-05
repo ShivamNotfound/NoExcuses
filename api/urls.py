@@ -11,4 +11,5 @@ urlpatterns = [path("home/", views.Home.as_view(), name = "home"),
                path("create_workout/", views.WorkoutCreateAPIView.as_view(), name="create_workout"),
                path("create_steps/", views.StepsCreateAPIView.as_view(), name="steps_workout"),
                path("get_workouts/", views.WorkoutListAPIView.as_view(), name="get_workouts"),
+                path("keep_alive/", views.keep_alive, name="keep_alive"),
                ]
