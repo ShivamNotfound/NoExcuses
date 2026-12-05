@@ -2,7 +2,7 @@ name: Keep Website Alive
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "0 4 * * *"
   workflow_dispatch:
 
 jobs:
