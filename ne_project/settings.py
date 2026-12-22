@@ -41,7 +41,11 @@ else:
 ALLOWED_HOSTS = ['localhost','noexcuses-qjae.onrender.com', '127.0.0.1']
 
 CSRF_TRUSTED_ORIGINS = ['https://noexcuses-qjae.onrender.com']
-
+render_hostname = env('RENDER_EXTERNAL_HOSTNAME', default='')
+if render_hostname:
+    ALLOWED_HOSTS.append(render_hostname)
+    CSRF_TRUSTED_ORIGINS.append(f'https://{render_hostname}')
+    
 
 # Application definition
 
