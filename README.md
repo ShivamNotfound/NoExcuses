@@ -4,7 +4,7 @@
 
 NoExcuses is a full-stack workout web application designed to make fitness more accessible and structured. It helps users discover suitable workouts based on their available equipment, training goals, and difficulty preferences.
 
-🌐 **Live Demo:** [noexcuses-qjae.onrender.com](https://noexcuses-qjae.onrender.com)
+🌐 **Live Demo:** [noexcuses-qjae.onrender.com](https://noexcuses-zf4q.onrender.com/select_equipment/)
 
 📂 **Source Code:** [GitHub Repository](https://github.com/ShivamNotfound/NoExcuses)
 
